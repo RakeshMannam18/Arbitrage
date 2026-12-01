@@ -1,0 +1,14 @@
+# Base colours for the dashboard theme (components and details in assets/theme.css).
+[theme]
+base = "dark"
+primaryColor = "#5B7CFA"
+backgroundColor = "#0A0D12"
+secondaryBackgroundColor = "#10151C"
+textColor = "#E8EDF4"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,24 @@
+# Secrets: API keys, passphrases, dashboard password (never commit)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local runtime data
+logs/
+*.log
+*.tmp
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

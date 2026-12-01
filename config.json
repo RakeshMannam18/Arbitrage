@@ -1,0 +1,41 @@
+{
+  "exchanges": {
+    "binance": true,
+    "bybit": false,
+    "bitget": true
+  },
+  "scan": {
+    "symbols": "",
+    "pairs": "",
+    "coins": "",
+    "quote": "USDT",
+    "quotes": "",
+    "top": 20
+  },
+  "watch": {
+    "symbols": "",
+    "pairs": "",
+    "coins": "ETH",
+    "quote": "USDT",
+    "quotes": ""
+  },
+  "execute": {
+    "mode": "semi",
+    "dry_run": true,
+    "yes": false,
+    "top_quotes": 1,
+    "amount": 0.06,
+    "min_net_bps": 5.0,
+    "max_net_bps": 300.0,
+    "max_notional": 100.0,
+    "price_offset_bps": 0.0,
+    "maker_only": false,
+    "timeout_seconds": 10.0,
+    "poll_interval_seconds": 0.5,
+    "symbols": "",
+    "pairs": "",
+    "coins": "ETH",
+    "quote": "USDT",
+    "quotes": ""
+  }
+}
